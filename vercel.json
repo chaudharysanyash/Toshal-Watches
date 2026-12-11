@@ -1,9 +1,10 @@
 {
+  "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!assets/|src/|.*\\.).*)",
       "destination": "/index.html"
     }
   ]
